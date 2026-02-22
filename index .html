@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linear vs Circular Queue</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav>
+        <h2>QUEUE UI - By ADITYA</h2>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#linear">Linear</a></li>
+            <li><a href="#circular">Circular</a></li>
+        </ul>
+    </nav>
+
+    <!-- HOME -->
+    <div class="hero" id="home">
+        <h1>QUEUE</h1>
+        <p>Linear Queue vs Circular Queue</p>
+    </div>
+
+    <!-- LINEAR SECTION -->
+    <div class="section" id="linear">
+        <div class="card">
+            <h2>🔵 Linear Queue</h2>
+
+            <div class="points">
+                <h3>✅ Advantages</h3>
+                <ul>
+                    <li>Simple and easy to implement.</li>
+                    <li>Easy to understand (basic FIFO concept).</li>
+                    <li>Suitable for small applications.</li>
+                    <li>Less logical complexity.</li>
+                    <li>Good for sequential data processing.</li>
+                </ul>
+
+                <h3>❌ Disadvantages</h3>
+                <ul>
+                    <li>Memory wastage problem (false overflow).</li>
+                    <li>Cannot reuse empty spaces after dequeue.</li>
+                    <li>Inefficient for large systems.</li>
+                    <li>Rear pointer only moves forward.</li>
+                    <li>Limited flexibility compared to circular queue.</li>
+                </ul>
+
+                <h3>⏱ Time Complexity</h3>
+                <table>
+                    <tr>
+                        <th>Operation</th>
+                        <th>Time Complexity</th>
+                    </tr>
+                    <tr>
+                        <td>Enqueue</td>
+                        <td>O(1)</td>
+                    </tr>
+                    <tr>
+                        <td>Dequeue</td>
+                        <td>O(1)</td>
+                    </tr>
+                    <tr>
+                        <td>Front</td>
+                        <td>O(1)</td>
+                    </tr>
+                    <tr>
+                        <td>Rear</td>
+                        <td>O(1)</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Linear Queue Demonstration</h2>
+            <div class="controls">
+                <input type="number" id="linearVal" placeholder="Enter value">
+                <button onclick="linearEnqueue()">Enqueue</button>
+                <button onclick="linearDequeue()">Dequeue</button>
+            </div>
+            <div class="queue-container" id="linearQueue"></div>
+        </div>
+    </div>
+
+    <!-- CIRCULAR SECTION -->
+    <div class="section" id="circular">
+        <div class="card">
+            <h2>🟢 Circular Queue</h2>
+
+            <div class="points">
+                <h3>✅ Advantages</h3>
+                <ul>
+                    <li>Efficient memory utilization.</li>
+                    <li>Reuses empty spaces after dequeue.</li>
+                    <li>No false overflow problem.</li>
+                    <li>Suitable for large systems.</li>
+                    <li>Better performance than linear queue.</li>
+                </ul>
+
+                <h3>❌ Disadvantages</h3>
+                <ul>
+                    <li>More complex logic.</li>
+                    <li>Difficult to implement compared to linear queue.</li>
+                    <li>Requires modulo arithmetic.</li>
+                    <li>Implementation errors are common.</li>
+                </ul>
+
+                <h3>⏱ Time Complexity</h3>
+                <table>
+                    <tr>
+                        <th>Operation</th>
+                        <th>Time Complexity</th>
+                    </tr>
+                    <tr>
+                        <td>Enqueue</td>
+                        <td>O(1)</td>
+                    </tr>
+                    <tr>
+                        <td>Dequeue</td>
+                        <td>O(1)</td>
+                    </tr>
+                    <tr>
+                        <td>Front</td>
+                        <td>O(1)</td>
+                    </tr>
+                    <tr>
+                        <td>Rear</td>
+                        <td>O(1)</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Circular Queue Demonstration</h2>
+            <div class="controls">
+                <input type="number" id="circularVal" placeholder="Enter value">
+                <button onclick="circularEnqueue()">Enqueue</button>
+                <button onclick="circularDequeue()">Dequeue</button>
+            </div>
+            <div class="queue-container" id="circularQueue"></div>
+        </div>
+    </div>
+
+    <footer>
+        © 2026 Linear vs Circular Queue | By Aditya
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
